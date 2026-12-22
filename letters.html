@@ -4,7 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Letters - Von Angels</title>
-<link rel="stylesheet" href="style.css">
+<style>
+body { text-transform: lowercase; margin: 0; padding: 40px 20px; background: #fff; color: #000; font-family: "Times New Roman", Times, serif; font-size: 18px; line-height: 1.5; }
+main { max-width: 640px; margin: 0 auto; }
+h1 { text-align: center; font-size: 32px; font-weight: bold; margin: 0 0 4px; }
+.tagline { text-align: center; margin: 0 0 32px; }
+hr { border: 0; border-top: 1px solid #000; margin: 24px 0; }
+ul { list-style: none; padding: 0; margin: 0; }
+li { margin: 8px 0; }
+a { color: #0000ee; }
+a:visited { color: #551a8b; }
+.soon { text-align: center; font-size: 24px; margin: 48px 0; }
+footer { text-align: center; font-size: 14px; margin-top: 40px; }
+.caps { text-transform: uppercase; }
+</style>
+<link rel="prefetch" href="index.html">
 </head>
 <body>
 <main>
@@ -22,5 +36,6 @@
   </ul>
   <footer>Copyright &copy; 2026 Von Angels</footer>
 </main>
+<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/sw.js'))</script>
 </body>
 </html>

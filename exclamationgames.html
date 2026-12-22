@@ -204,7 +204,7 @@
         <span class="suit s2" aria-hidden="true">♥</span>
         <span class="suit s3" aria-hidden="true">♣</span>
         <span class="suit s4" aria-hidden="true">♦</span>
-        <img src="img/spar-icon.png" alt="SPAR! card game icon">
+        <img src="img/spar-icon.jpg" alt="SPAR! card game icon">
       </div>
       <span class="tag">Now playing</span>
       <h3>SPAR!</h3>
@@ -271,5 +271,6 @@
   }), { threshold: .15 });
   document.querySelectorAll('.card').forEach(el => io.observe(el));
 </script>
+<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/sw.js'))</script>
 </body>
 </html>
