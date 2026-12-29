@@ -1,5 +1,5 @@
 const CACHE = 'vonangels-v1';
-const PAGES = ['/', 'index.html', 'about.html', 'portfolio.html', 'letters.html', 'contact.html', 'exclamationgames.html'];
+const PAGES = ['/', 'index.html', 'about.html', 'portfolio.html', 'archives.html', 'contact.html', 'exclamationgames.html'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(PAGES)).then(() => self.skipWaiting()));
