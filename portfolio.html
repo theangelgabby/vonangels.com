@@ -16,15 +16,21 @@ li { margin: 8px 0; }
 a { color: #0000ee; }
 a:visited { color: #551a8b; }
 .home-link { line-height: 1.5; margin: 0 0 11.4px; }
-.page-content { height: 180px; display: flex; align-items: center; }
-.portfolio-list { width: 100%; font-size: 24px; margin: 0; }
+.page-content { height: 180px; display: flex; align-items: center; justify-content: space-between; position: relative; padding-bottom: 28px; }
+.portfolio-list { font-size: 24px; margin: 0; }
+.right { text-align: right; }
+.see-all { position: absolute; bottom: 16px; left: 0; right: 0; text-align: center; margin: 0; line-height: 1.2; }
 footer { text-align: center; font-size: 14px; margin-top: 40px; }
 .caps { text-transform: uppercase; }
 </style>
 <link rel="prefetch" href="angels.html">
 <link rel="prefetch" href="xgames.html">
 <link rel="prefetch" href="footloose.html">
-<script type="speculationrules">{"prerender": [{"urls": ["angels.html", "xgames.html", "footloose.html"], "eagerness": "immediate"}]}</script>
+<link rel="prefetch" href="wings.html">
+<link rel="prefetch" href="stars.html">
+<link rel="prefetch" href="angelspay.html">
+<link rel="prefetch" href="holdings.html">
+<script type="speculationrules">{"prerender": [{"urls": ["angels.html", "xgames.html", "footloose.html", "wings.html", "stars.html", "angelspay.html", "holdings.html"], "eagerness": "immediate"}]}</script>
 </head>
 <body>
 <main>
@@ -36,8 +42,13 @@ footer { text-align: center; font-size: 14px; margin-top: 40px; }
       <li><a href="angels.html">angels</a></li>
       <li><a href="xgames.html"><span class="caps">X! GAMES</span></a></li>
       <li><a href="footloose.html">footloose</a></li>
-
     </ul>
+    <ul class="portfolio-list right">
+      <li><a href="wings.html">wings</a></li>
+      <li><a href="stars.html">stars</a></li>
+      <li><a href="angelspay.html">angelspay</a></li>
+    </ul>
+    <p class="see-all"><a href="holdings.html">see all</a></p>
   </section>
   <hr>
   <footer>copyright &copy; 2026 von angels</footer>
